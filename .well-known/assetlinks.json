@@ -1,1 +1,8 @@
-[{ "relation": ["delegate_permission/common.handle_all_urls"], "target": { "namespace": "android_app", "package_name": "io.github.devenglish.xinglish", "sha256_cert_fingerprints": ["ED:77:A9:B0:0E:7C:5F:90:87:46:DD:32:BD:49:EB:62:95:18:CA:30:D1:CC:4F:B8:7A:A3:BA:06:25:6C:01:D0"] } }]
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.devenglish.xinglish",
+        "sha256_cert_fingerprints": ["ED:77:A9:B0:0E:7C:5F:90:87:46:DD:32:BD:49:EB:62:95:18:CA:30:D1:CC:4F:B8:7A:A3:BA:06:25:6C:01:D0"]
+      }
+    }]
